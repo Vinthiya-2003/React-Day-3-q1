@@ -1,0 +1,42 @@
+/* src/MiniProject3ShowHideText.css */
+.mp3-card {
+  max-width: 360px;
+  margin: 28px auto;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+  text-align: center;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.hello-text {
+  display: inline-block;
+  margin: 12px 0;
+  padding: 8px 14px;
+  background: #eef7ff;
+  color: #0b63d6;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.mp3-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.mp3-buttons button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #cfcfcf;
+  background: #fff;
+  cursor: pointer;
+}
+
+.mp3-note {
+  margin-top: 12px;
+  color: #666;
+  font-size: 13px;
+}
